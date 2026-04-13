@@ -1,0 +1,49 @@
+/* ============================================
+   OPTION BUTTONS - HOVER
+   ============================================ */
+
+/* Hover sur les boutons option (page 2) */
+.option-btn:hover {
+  border-color: #A729F5;
+}
+
+/* Hover sur la lettre quand on survole le bouton */
+.option-btn:hover .option-letter {
+  background-color: #F6E7FF;
+  color: #A729F5;
+}
+
+
+/* ============================================
+   SCROLLBAR
+   ============================================ */
+
+/* Cache la scrollbar mais garde le scroll */
+body {
+  overflow-x: hidden;
+}
+
+
+/* ============================================
+   TRANSITIONS GÉNÉRALES
+   ============================================ */
+
+.option-btn {
+  transition: border-color 0.2s ease;
+}
+
+/* ============================================
+   SCROLL MOBILE
+   ============================================ */
+
+#question-screen {
+  overflow-y: auto;
+}
+
+#start-screen {
+  overflow-y: auto;
+}
+
+#score-screen {
+  overflow-y: auto;
+}
